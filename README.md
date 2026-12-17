@@ -1,7 +1,7 @@
 # Hi, I'm Ahmed Elshrkawy
 
 **Full-Stack Developer** · TypeScript · React · Next.js · NestJS · PostgreSQL · React Native
-Cairo, Egypt · Open to remote and hybrid roles
+Cairo, Egypt ·
 
 I build production web and mobile applications from database design to the user interface. Over the past 4 years I've shipped a B2B marketplace, learning management systems, an accounting ERP, fintech dashboards, insurance claims workflows, and a low-code AI workflow builder for clients in Egypt, the UAE, and Saudi Arabia.
 
